@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Is se upar wala white space/margin khatam ho jayega */
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0f172a;
+        }
+        /* Links ke upar mouse le jaane se color change hone ke liye */
+        
+        .nav-link:hover {
+            color: #06b6d4 !important;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav style="background-color: #0f172a; padding: 25px 20px; display: flex; justify-content: space-between; align-items: center; color: white; font-family: sans-serif;">
+
+        <!-- Logo / Name -->
+        <div style="font-size: 24px; font-weight: bold; color: #06b6d4; cursor: pointer;">
+            Arslan Sheikh
+        </div>
+
+        <!-- Menu Links (Ab ye perfectly kaam karenge) -->
+        <div style="display: flex; gap: 25px;">
+            <a href="About.html" target="_top" class="nav-link" style="color: white; text-decoration: none; font-size: 16px; font-weight: 500;">About</a>
+            <a href="#projects" class="nav-link" style="color: white; text-decoration: none; font-size: 16px; font-weight: 500;">Projects</a>
+            <a href="Contact.html" target="_top" class="nav-link" style="color: white; text-decoration: none; font-size: 16px; font-weight: 500;">Contact</a>
+        </div>
+
+    </nav>
+
+</body>
+
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arslan Sheikh | Computer System Engineer</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b0f19;
+            /* Premium Technical Grid Background Effect */
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        /* Capsule Navbar Design like Arslan Javed's site */
+        
+        .navbar-container {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .capsule-nav {
+            background-color: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid #1e293b;
+            padding: 15px 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 1100px;
+        }
+        
+        .nav-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #06b6d4;
+        }
+        /* Hero Layout - Flexbox for text and side image */
+        
+        .hero-section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 100px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .hero-image-area {
+            width: 350px;
+            height: 400px;
+            background-color: #111827;
+            border: 1px solid #1e293b;
+            border-radius: 24px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .hero-image-area img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* Verified Badge styling */
+        
+        .badge {
+            background-color: rgba(6, 182, 212, 0.1);
+            color: #06b6d4;
+            border: 1px solid rgba(6, 182, 212, 0.2);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+        /* Buttons Style */
+        
+        .btn-primary {
+            background-color: #ffffff;
+            color: #0b0f19;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            display: inline-block;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+        
+        .btn-primary:hover {
+            background-color: #06b6d4;
+            color: #ffffff;
+        }
+        
+        .btn-secondary {
+            border: 1px solid #334155;
+            color: #ffffff;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            display: inline-block;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-left: 15px;
+            transition: 0.3s;
+            background-color: transparent;
+        }
+        
+        .btn-secondary:hover {
+            border-color: #ffffff;
+        }
+        /* Technical Cards Design */
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .tech-card {
+            background-color: rgba(17, 24, 39, 0.6);
+            border: 1px solid #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+        
+        .tech-card:hover {
+            border-color: #06b6d4;
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar-container">
+        <nav class="capsule-nav">
+            <div style="font-size: 20px; font-weight: bold; letter-spacing: 1px;">
+                ARSLAN SHEIKH<span style="color: #06b6d4;"> • ENGINEER</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="badge">
+                <span style="font-size: 14px;">⚡</span> Computer System Engineer
+            </div>
+            <h1 style="font-size: 56px; margin: 0 0 20px 0; font-weight: 800; line-height: 1.1; letter-spacing: -1px;">
+                ARSLAN SHEIKH
+            </h1>
+            <p style="color: #94a3b8; font-size: 18px; line-height: 1.7; margin-bottom: 40px; max-width: 600px;">
+                Specializing in <span style="color: #ffffff; font-weight: 600; border-bottom: 2px solid #06b6d4;">Web Development</span>, full-stack digital portals, and smart software engineering. Passionate about building highly secure and scalable
+                computing solutions.
+            </p>
+            <div>
+                <a href="#projects" class="btn-primary">Explore Work</a>
+                <a href="#contact" class="btn-secondary">Contact Now</a>
+            </div>
+        </div>
+
+        <div class="hero-image-area">
+            <img src="assets/my_photo.png" alt="Arslan Sheikh">
+        </div>
+    </section>
+
+    <section id="about" style="border-top: 1px solid #1e293b; padding: 100px 20px; background-color: rgba(15, 23, 42, 0.4);">
+        <div class="hero-section" style="padding: 0;">
+            <div class="hero-content">
+                <div style="color: #06b6d4; text-transform: uppercase; font-size: 12px; font-weight: bold; letter-spacing: 2px; margin-bottom: 10px;">// ABOUT ME</div>
+                <h2 style="font-size: 38px; font-weight: 800; margin-top: 0; margin-bottom: 25px;">ENGINEERING A DIGITAL FUTURE.</h2>
+                <p style="color: #94a3b8; font-size: 17px; line-height: 1.8;">
+                    I am an undergraduate Computer Engineering student with a deep interest in software systems and secure networks. My expertise includes designing optimized database web systems and deploying smart architectural code layouts.
+                </p>
+            </div>
+
+            <div class="hero-content" style="min-width: 300px;">
+                <div style="background-color: #111827; border: 1px solid #1e293b; padding: 30px; border-radius: 16px;">
+                    <div style="margin-bottom: 20px; border-bottom: 1px solid #1e293b; padding-bottom: 15px;">
+                        <span style="color: #06b6d4; font-size: 12px; font-weight: bold; display: block; margin-bottom: 5px; letter-spacing: 1px;">LOCATION</span>
+                        <span style="font-size: 16px; font-weight: 600;">Nasirabad Sindh Pakistan</span>
+                    </div>
+                    <div style="margin-bottom: 20px; border-bottom: 1px solid #1e293b; padding-bottom: 15px;">
+                        <span style="color: #06b6d4; font-size: 12px; font-weight: bold; display: block; margin-bottom: 5px; letter-spacing: 1px;">WHATSAPP / CONTACT</span>
+                        <span style="font-size: 16px; font-weight: 600;">+92 345 2352252</span>
+                    </div>
+                    <div>
+                        <span style="color: #06b6d4; font-size: 12px; font-weight: bold; display: block; margin-bottom: 5px; letter-spacing: 1px;">EMAIL / REACH OUT</span>
+                        <span style="font-size: 16px; font-weight: 600; color: #94a3b8;">arsalanshykh4567@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" style="max-width: 1100px; margin: 0 auto; padding: 100px 20px; border-top: 1px solid #1e293b;">
+        <div style="color: #06b6d4; text-transform: uppercase; font-size: 12px; font-weight: bold; letter-spacing: 2px; margin-bottom: 10px; text-align: center;">// PORTFOLIO</div>
+        <h2 style="font-size: 38px; font-weight: 800; text-align: center; margin-top: 0; margin-bottom: 50px;">FEATURED ENGINEERING WORK</h2>
+
+        <div class="project-grid">
+            <div class="tech-card">
+                <h3 style="font-size: 22px; margin-top: 0; margin-bottom: 12px; font-weight: 700;">Cybercrime Reporting & Management System</h3>
+                <p style="color: #94a3b8; font-size: 15px; line-height: 1.6; margin-bottom: 25px;">
+                    An advanced web portal engineered to securely log and track digital offenses. Deployed with secure backend architectures to keep investigative analytics confidential and efficient.
+                </p>
+                <div style="color: #06b6d4; font-size: 12px; font-weight: bold; letter-spacing: 1px;">PHP • MYSQL • SECURE PORTAL</div>
+            </div>
+
+            <div class="tech-card">
+                <h3 style="font-size: 22px; margin-top: 0; margin-bottom: 12px; font-weight: 700;">Handwritten Digit Recognition</h3>
+                <p style="color: #94a3b8; font-size: 15px; line-height: 1.6; margin-bottom: 25px;">
+                    A machine learning setup relying on Convolutional Neural Networks (CNN) to intelligently decipher and map noisy custom script inputs into highly precise numerical outputs.
+                </p>
+                <div style="color: #06b6d4; font-size: 12px; font-weight: bold; letter-spacing: 1px;">PYTHON • DEEP LEARNING • CNN</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="border-top: 1px solid #1e293b; padding: 100px 20px; background-color: rgba(11, 15, 25, 0.8);">
+        <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+            <div style="color: #06b6d4; text-transform: uppercase; font-size: 12px; font-weight: bold; letter-spacing: 2px; margin-bottom: 10px;">// CONNECTION</div>
+            <h2 style="font-size: 38px; font-weight: 800; margin-top: 0; margin-bottom: 15px;">START A PROJECT</h2>
+            <p style="color: #94a3b8; font-size: 16px; margin-bottom: 40px;">Drop a secure brief below to initiate technical collaboration.</p>
+
+            <div style="display: flex; flex-direction: column; gap: 20px; text-align: left;">
+                <input type="text" placeholder="Your Full Name" style="padding: 16px; border-radius: 8px; border: 1px solid #1e293b; background-color: #111827; color: white; font-size: 15px; outline: none; transition: 0.3s;">
+                <input type="email" placeholder="Your Email Address" style="padding: 16px; border-radius: 8px; border: 1px solid #1e293b; background-color: #111827; color: white; font-size: 15px; outline: none;">
+                <textarea placeholder="Project Specifications / Message" rows="5" style="padding: 16px; border-radius: 8px; border: 1px solid #1e293b; background-color: #111827; color: white; font-size: 15px; outline: none; resize: none;"></textarea>
+                <button style="background-color: #ffffff; color: #0b0f19; padding: 16px; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s;">Submit Request</button>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
